@@ -1,0 +1,14 @@
+{
+  "format": 1,
+  "operations": {
+    "choisir_branche": {
+      "module": "principal", "fonction": "A",
+      "description": "Exécuter la branche B ou C puis reprendre A.",
+      "parametres": {"X": {"type": "boolean"}},
+      "sortie": {"type": "object", "properties": {
+        "branche": {"type": "string", "enum": ["B", "C"]},
+        "valeur": {"type": "integer"}
+      }}
+    }
+  }
+}

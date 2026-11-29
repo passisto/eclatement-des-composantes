@@ -1,0 +1,32 @@
+name: Signaler un problème
+description: Décrire un comportement reproductible avec des données fictives.
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Ne joignez aucun secret, base réelle, projet client ou information personnelle.
+        Pour une vulnérabilité, lisez SECURITY.md et utilisez un canal privé.
+  - type: input
+    id: version
+    attributes:
+      label: Version ou commit du framework
+    validations:
+      required: true
+  - type: input
+    id: environnement
+    attributes:
+      label: OS, architecture et version de Python
+    validations:
+      required: true
+  - type: textarea
+    id: reproduire
+    attributes:
+      label: Étapes minimales avec code et données fictifs
+    validations:
+      required: true
+  - type: textarea
+    id: attendu
+    attributes:
+      label: Résultat attendu et résultat observé
+    validations:
+      required: true

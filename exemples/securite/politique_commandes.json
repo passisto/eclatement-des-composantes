@@ -1,0 +1,30 @@
+{
+  "format": 1,
+  "operations": {
+    "traiter_commandes": {
+      "module": "principal",
+      "fonction": "executer",
+      "description": "Calculer le bilan d'un lot de commandes fictives.",
+      "parametres": {
+        "scenario": {"type": "string", "description": "Lot à traiter : standard pour les commandes habituelles, erreurs pour le lot de test contenant des erreurs, vide pour un lot sans commande.", "enum": ["standard", "erreurs", "vide"], "default": "standard"},
+        "livraison": {"type": "string", "description": "Mode de livraison : standard (normale) ou express (rapide). Indépendant du choix de lot et de remise.", "enum": ["standard", "express"], "default": "standard"},
+        "remise": {"type": "string", "description": "Option de remise : fidelite pour la remise de fidélité, aucune pour sans remise. Aucun taux libre n'est accepté.", "enum": ["fidelite", "aucune"], "default": "fidelite"}
+      },
+      "sortie": {
+        "type": "object",
+        "properties": {
+          "bilan": {
+            "type": "object",
+            "properties": {
+              "acceptees": {"type": "integer", "minimum": 0},
+              "refusees": {"type": "integer", "minimum": 0},
+              "articles": {"type": "integer", "minimum": 0},
+              "total_centimes": {"type": "integer", "minimum": 0},
+              "total_affiche": {"type": "string", "maxLength": 64}
+            }
+          }
+        }
+      }
+    }
+  }
+}

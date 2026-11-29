@@ -1,0 +1,12 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "Structure publique d'une intention",
+  "type": "object",
+  "additionalProperties": false,
+  "required": ["operation", "arguments"],
+  "properties": {
+    "operation": {"type": "string", "pattern": "^[a-z][a-z0-9_]{0,63}$"},
+    "arguments": {"type": "object", "maxProperties": 32}
+  },
+  "$comment": "Les noms, types, valeurs par défaut et domaines des arguments sont contrôlés séparément par la politique signée. Ce fichier documente la structure ; le contrôleur réalise une validation dédiée sans bibliothèque JSON Schema."
+}

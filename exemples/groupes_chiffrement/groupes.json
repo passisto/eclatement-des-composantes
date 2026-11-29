@@ -1,0 +1,8 @@
+{
+  "format": 1,
+  "groupes": {
+    "K12": ["fichier1.py", "fichier2.py"],
+    "K3": ["fichier3.py"],
+    "K45": ["fichier4.py", "fichier5.py"]
+  }
+}

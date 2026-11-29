@@ -1,0 +1,4 @@
+{
+  "operation": "traiter_commandes",
+  "arguments": {"scenario": "standard", "livraison": "standard", "remise": "fidelite"}
+}

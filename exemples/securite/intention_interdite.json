@@ -1,0 +1,4 @@
+{
+  "operation": "executer_code_libre",
+  "arguments": {"code": "print('ce contenu ne doit jamais être exécuté')"}
+}

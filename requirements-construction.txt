@@ -1,0 +1,2 @@
+# Environnement de construction distinct ; inutile pour exécuter un export Python.
+Nuitka==4.4
